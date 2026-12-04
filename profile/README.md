@@ -1,6 +1,6 @@
-﻿<p align="left">
+<p align="left">
   <a href="https://dendro-logic.com">
-    <img src="../assets/logo.png" alt="Dendro Logic" width="72" height="72" />
+    <img src="https://raw.githubusercontent.com/Dendro-Logic/.github/main/assets/logo.png" alt="Dendro Logic" width="72" height="72" />
   </a>
 </p>
 
@@ -10,7 +10,7 @@
 
 We build real software products from first idea to live users, work alongside engineering teams as hands-on technical leaders, and publish the open-source AI delivery rules, checks, and skills we run on our own work every day.
 
-## Open-source flagship: `agentic-delivery`
+## Open-source flagship: [Dendro-Logic/agentic-delivery](https://github.com/Dendro-Logic/agentic-delivery)
 
 Everything we use to keep coding agents accurate across greenfield products and 70+ repo client estates, packaged in three adoption levels:
 
